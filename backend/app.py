@@ -4,7 +4,11 @@ from flask_cors import CORS
 
 app=Flask(__name__)
 
-CORS(app, origins=["http://localhost:5173", "http://localhost:8080"])
+CORS(app, origins=[
+    "http://localhost:5173",
+    "http://localhost:8080",
+    "https://weather-app-1-wyw6.onrender.com"
+])
 
 @app.route("/weather")
 def get_info():
