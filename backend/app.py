@@ -19,6 +19,7 @@ def get_info():
     }
 
     loc_data = requests.get(geo_url, params=geo_params)
+    print("GEOCODING:", loc_data.status_code, loc_data.text)
     location = loc_data.json()
 
     longitude = location['results'][0]['longitude']
@@ -36,7 +37,7 @@ def get_info():
     }
 
     weather = requests.get(url,params=params)
-
+    print("FORECAST:", weather.status_code, weather.text)
     return jsonify(weather.json())    
 
 if __name__=="__main__":
