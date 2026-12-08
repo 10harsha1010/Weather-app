@@ -1,6 +1,6 @@
-# WeatherApp – Weather Forecast Application
+# WeatherNow – Weather Forecast Application
 
-WeatherApp is a full-stack weather forecasting application that provides current weather information and a 3-day weather forecast for searched cities.
+WeatherNow is a full-stack weather forecasting application that provides current weather information and a 3-day weather forecast for searched cities.
 
 The application uses React for the frontend and Flask for the backend, which communicates with an external weather API to retrieve weather data.
 
