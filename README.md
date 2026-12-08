@@ -21,7 +21,7 @@ The application uses React for the frontend and Flask for the backend, which com
 ## Tech Stack
 
 **Frontend**
-- React.js
+- React
 - JavaScript
 - HTML5
 - CSS3
@@ -102,7 +102,7 @@ pip install -r requirements.txt
 Start the Flask application:
 
 ```bash
-python run.py
+python app.py
 ```
 
 ### 3. Start the Frontend
@@ -126,15 +126,3 @@ Docker provides isolated environments for application components and their depen
 ## Deployment
 
 The application is deployed using Render, with Docker used for containerization.
-
-## Future Improvements
-
-- Add more detailed weather metrics.
-- Improve error handling for invalid city searches.
-- Introduce weather alerts and additional forecast visualizations.
-
-## Author
-
-Developed as a full-stack development project to explore React, Flask, REST API integration, Docker, and cloud deployment.
-
-**GitHub:** https://github.com/10harsha1010/Weather-app
